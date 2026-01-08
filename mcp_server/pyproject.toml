@@ -1,0 +1,15 @@
+[project]
+name = "mcp-server"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "azure-core>=1.36.0",
+    "azure-search-documents>=11.6.0",
+    "mcp[cli]>=1.21.2",
+    "openai>=2.8.1",
+    "python-dotenv>=1.2.1",
+    "tiktoken>=0.12.0",
+]
+
